@@ -1,0 +1,69 @@
+# Blender
+*.blend1
+*.blend2
+__pycache__/
+*.py[cod]
+
+# Unreal Engine
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# TouchDesigner
+backup/
+*.toe.bak
+
+# MadMapper
+*.mad.bak
+
+# API Keys & Credentials
+.env
+*.key
+credentials.json
+api_config.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp files
+tmp/
+temp/
+*.tmp
+*.log
+
+# Rendered output
+renders/
+output/
+*.png
+*.jpg
+*.mp4
+*.avi
+*.mov
+
+# Keep example files
+!examples/*.png
+!examples/*.jpg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python virtual environments
+venv/
+env/
+.venv/
+
+# Node modules (if using any JS tools)
+node_modules/
+
