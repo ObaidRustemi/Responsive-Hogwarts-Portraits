@@ -72,7 +72,7 @@ An interactive installation where:
 
 ```powershell
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/Responsive-Hogwarts-Portraits.git
+git clone https://github.com/ObaidRustemi/Responsive-Hogwarts-Portraits.git
 cd Responsive-Hogwarts-Portraits
 
 # Install Kinect SDK
@@ -201,8 +201,8 @@ MIT License - See [LICENSE](LICENSE) for details
 
 Questions? Ideas? Want to see it in action?
 
-**Project Creator**: [Your Name]
-**GitHub**: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+**Project Creator**: Obaid Rustemi
+**GitHub**: [@ObaidRustemi](https://github.com/ObaidRustemi)
 
 ---
 
